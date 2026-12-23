@@ -194,7 +194,7 @@ Desenvolvedor de software focado na construção de aplicações web e APIs esca
       <br>Github Actions
     </td>
     <td align="center" width="90">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="45" height="45" alt="AWS" />
+      <img src="https://skillicons.dev/icons?i=aws" width="45" height="45" alt="AWS" />
       <br>AWS
     </td>
     <td align="center" width="90">
