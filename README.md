@@ -1,22 +1,24 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=fff&size=35&center=true&vCenter=true&width=1000&lines=OLÁ,+MEU+NOME+É+Erivaldo+Cazinga;Sou+um+Desenvolvedor+de+Software;Especializando-me+em+JavaScript+e+TypeScript)](https://git.io/typing-svg)
+<div align="center">
+  <h1>Erivaldo Cazinga</h1>
+  <p>Desenvolvedor Full-Stack · TypeScript · React · Next.js · Node.js</p>
+</div>
 
-## Sobre Mim 🚀
+## Sobre
 <img
   src="https://github.com/user-attachments/assets/e5bae9f6-3768-4ae1-bb19-2a9c05beaaa8"
-  width="300"
+  width="280"
   align="right"
 />
 
-Olá! Sou o **Erivaldo Cazinga**, desenvolvedor de software apaixonado por transformar ideias em soluções tecnológicas robustas e elegantes.
+Desenvolvedor de software focado na construção de aplicações web e APIs escaláveis utilizando o ecossistema **JavaScript/TypeScript**.
 
-Trabalho com **JavaScript, TypeScript, React.js, Node.js com Prisma e Next.js**, focando em aplicações escaláveis, modernas e de alta performance.
+* **Front-end:** React, Next.js, Tailwind CSS e gerenciamento de estado.
+* **Back-end:** Node.js, Fastify/Express/NestJS e modelagem de dados com PostgreSQL e Prisma.
+* **UI/UX:** Base em design gráfico aplicada à consistência visual e usabilidade das interfaces.
 
-Estou em constante evolução, aprendendo novas tecnologias e contribuindo para projetos com impacto real.  
-Também tenho base em design gráfico, o que melhora a experiência visual das aplicações.
+📍 Luanda, Angola · Aberto a projetos e colaborações técnicas.
 
-🇦🇴 Comunidade tech de Angola · Aberto a colaborações
-
-<br>
+<br clear="right" />
 <br>
 
 <p align="center">
@@ -45,11 +47,9 @@ Também tenho base em design gráfico, o que melhora a experiência visual das a
   />
 </p>
 
-
-<br>
 <br>
 
-<h2 align="center"> Skills</h2>
+<h2 align="center">Skills</h2>
 
 <table align="center">
   <tr>
@@ -203,19 +203,19 @@ Também tenho base em design gráfico, o que melhora a experiência visual das a
     </td>
   </tr>
 </table>
-  <br>
-<div align="center" >
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png" width="10%" alt="Broken system!"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png" width="10%" alt="It's working!"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png" width="10%" alt="It's working but you don't know how!"/>
-  <br>
-  <br>
 
-<p>
-  <a href="https://www.instagram.com/cazarth_designer/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="www.linkedin.com/in/erivaldo-caginga-367004282" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://mrsolverdev.eclipsesolutions.ao/en" target="_blank"><img src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Website" /></a>
-</p>
+<br>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png" width="10%" alt="Broken system!" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png" width="10%" alt="It's working!" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png" width="10%" alt="It's working but you don't know how!" />
+  <br><br>
+  <p>
+    <a href="https://www.instagram.com/cazarth_designer/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+    <a href="https://www.linkedin.com/in/erivaldo-caginga-367004282" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://mrsolverdev.eclipsesolutions.ao/en" target="_blank"><img src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Website" /></a>
+  </p>
 </div>
