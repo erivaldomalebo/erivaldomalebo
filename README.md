@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Erivaldo Cazinga</h1>
+  <h1>Erivaldo Caginga</h1>
   <p>Desenvolvedor Full-Stack · TypeScript · React · Next.js · Node.js</p>
 </div>
 
