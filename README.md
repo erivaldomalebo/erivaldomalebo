@@ -62,15 +62,15 @@ Também tenho base em design gráfico, o que melhora a experiência visual das a
       <br>CSS3
     </td>
     <td align="center" width="90">
-      <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="45" height="45" />
-      <br>Javascript
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45" />
+      <br>JavaScript
     </td>
     <td align="center" width="90">
-      <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="45" height="45" />
-      <br>Typescript
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" width="45" height="45" />
+      <br>TypeScript
     </td>
     <td align="center" width="90">
-      <img src="https://techstack-generator.vercel.app/react-icon.svg" width="45" height="45" alt="React" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="45" height="45" />
       <br>React
     </td>
     <td align="center" width="90">
@@ -83,12 +83,12 @@ Também tenho base em design gráfico, o que melhora a experiência visual das a
     </td>
   </tr>
   <tr>
-     <td align="center" width="90">
+    <td align="center" width="90">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="45" height="45" alt="C" />
       <br>C
     </td>
     <td align="center" width="90">
-      <img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="45" height="45" alt="RestAPI" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="45" height="45" alt="RestAPI" />
       <br>RestAPI
     </td>
     <td align="center" width="90">
@@ -126,7 +126,7 @@ Também tenho base em design gráfico, o que melhora a experiência visual das a
       <br>Redis
     </td>
     <td align="center" width="90">
-      <img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="45" height="45" alt="MySQL" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL" />
       <br>MySQL
     </td>
     <td align="center" width="90">
@@ -144,19 +144,19 @@ Também tenho base em design gráfico, o que melhora a experiência visual das a
   </tr>
   <tr>
     <td align="center" width="90">
-      <img src="https://techstack-generator.vercel.app/eslint-icon.svg" width="45" height="45" alt="ESLint" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eslint/eslint-original.svg" width="45" height="45" alt="ESLint" />
       <br>ESLint
     </td>
     <td align="center" width="90">
-      <img src="https://techstack-generator.vercel.app/jest-icon.svg" width="45" height="45" alt="Jest" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jest/jest-plain.svg" width="45" height="45" alt="Jest" />
       <br>Jest
     </td>
     <td align="center" width="90">
-      <img src="https://techstack-generator.vercel.app/java-icon.svg" width="45" height="45" alt="Java" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="45" height="45" alt="Java" />
       <br>Java
     </td>
     <td align="center" width="90">
-      <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="45" height="45" alt="Docker" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="45" height="45" alt="Docker" />
       <br>Docker
     </td>
     <td align="center" width="90">
@@ -164,7 +164,7 @@ Também tenho base em design gráfico, o que melhora a experiência visual das a
       <br>Tailwind CSS
     </td>
     <td align="center" width="90">
-      <img src="https://techstack-generator.vercel.app/storybook-icon.svg" width="45" height="45" alt="Storybook" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/storybook/storybook-original.svg" width="45" height="45" alt="Storybook" />
       <br>Storybook
     </td>
     <td align="center" width="90">
@@ -186,7 +186,7 @@ Também tenho base em design gráfico, o que melhora a experiência visual das a
       <br>Git
     </td>
     <td align="center" width="90">
-      <img src="https://techstack-generator.vercel.app/github-icon.svg" width="45" height="45" alt="Github" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="45" height="45" alt="Github" />
       <br>Github
     </td>
     <td align="center" width="90">
@@ -216,6 +216,6 @@ Também tenho base em design gráfico, o que melhora a experiência visual das a
 <p>
   <a href="https://www.instagram.com/cazarth_designer/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="www.linkedin.com/in/erivaldo-caginga-367004282" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://erivaldocaginga22.vercel.app" target="_blank"><img src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Website" /></a>
+  <a href="https://mrsolverdev.eclipsesolutions.ao/en" target="_blank"><img src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Website" /></a>
 </p>
 </div>
